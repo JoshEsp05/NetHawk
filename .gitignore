@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ===== Nethawk: exclusiones específicas =====
+.env.*
+!.env.example
+*.key
+*.secret
+config_local.py
+informes/
+output*.txt
+output*.md
+output*.json
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
